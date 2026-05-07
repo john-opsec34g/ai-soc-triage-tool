@@ -1,2 +1,83 @@
-# ai-soc-triage-tool
-AI-powered SOC alert triage tool using Google Gemini — analyses security alerts, maps MITRE ATT&amp;CK techniques, generates investigation checklists and professional reports
+# 🤖 AI-Powered SOC Alert Triage Tool
+
+> Built by John Victory | Junior SOC Analyst in Training
+> GitHub: github.com/john-opsec34g
+
+---
+
+## Overview
+
+A Python-based Security Operations Centre (SOC) triage tool 
+that uses Google Gemini AI to analyse security alerts and 
+provide structured incident response guidance.
+
+Built to simulate real SOC Tier 1 analyst workflows — the tool 
+takes a security alert as input and returns a complete triage 
+analysis including verdict, severity, MITRE ATT&CK mapping, 
+immediate actions, investigation checklists, and detection 
+queries for both Microsoft Sentinel (KQL) and Splunk (SPL).
+
+---
+
+## Why I Built This
+
+As part of my SOC analyst training I wanted to explore how AI 
+can assist Tier 1 analysts with alert triage — reducing the 
+time spent on initial analysis and ensuring consistent 
+documentation of every alert.
+
+This tool demonstrates:
+- Understanding of real SOC analyst workflows
+- MITRE ATT&CK framework knowledge
+- Python scripting and API integration
+- Practical application of AI in security operations
+
+---
+
+## Features
+
+- **AI-Powered Analysis** — Google Gemini analyses every alert
+- **15 Real-World Attack Scenarios** — Based on actual incidents 
+  including WannaCry, SolarWinds, Log4Shell, Cobalt Strike, 
+  BlackCat ransomware, and more
+- **MITRE ATT&CK Auto-Detection** — Automatically maps alerts 
+  to tactics and techniques
+- **Session Correlation** — Detects if multiple alerts in a 
+  session share IPs, accounts, or indicators
+- **Investigation Checklists** — Specific step-by-step 
+  checklists generated per alert type
+- **KQL Detection Queries** — Microsoft Sentinel queries 
+  generated for each alert
+- **SPL Detection Queries** — Splunk queries generated for 
+  each alert
+- **Professional Reports** — Saves both text and HTML reports
+- **Random Attack Mode** — AI analyses a surprise scenario 
+  for continuous practice
+
+---
+
+## Attack Scenarios Included
+
+| ID | Scenario | Category |
+|---|---|---|
+| RW-001 | SolarWinds Supply Chain Attack | APT |
+| RW-002 | WannaCry Ransomware Propagation | Ransomware |
+| RW-003 | Business Email Compromise | Social Engineering |
+| RW-004 | Log4Shell RCE Exploitation | Vulnerability |
+| RW-005 | Cobalt Strike Beacon C2 | Command and Control |
+| RW-006 | DCSync Attack on Domain Controller | Credential Theft |
+| RW-007 | AiTM Phishing MFA Bypass | Credential Harvesting |
+| RW-008 | Insider Threat Data Exfiltration | Insider Threat |
+| RW-009 | Cryptojacking via WordPress | Resource Hijacking |
+| RW-010 | Pass-the-Hash Lateral Movement | Lateral Movement |
+| RW-011 | SQL Injection Database Breach | Web Application |
+| RW-012 | Malicious Macro Spearphishing | Initial Access |
+| RW-013 | VPN Zero-Day Exploitation | Zero-Day |
+| RW-014 | BlackCat Ransomware Chain | Ransomware |
+| RW-015 | AWS S3 Misconfiguration Breach | Cloud Security |
+
+---
+
+## Sample Output
+
+When you run the tool and select a scenario, the AI returns:
