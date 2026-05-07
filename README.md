@@ -81,3 +81,26 @@ This tool demonstrates:
 ## Sample Output
 
 When you run the tool and select a scenario, the AI returns:
+
+VERDICT: True Positive
+SEVERITY: Critical
+CONFIDENCE: High
+MITRE ATT&CK MAPPING:
+Technique: T1486 — Data Encrypted for Impact
+Tactic: Impact
+THREAT ASSESSMENT:
+This alert represents an active ransomware infection...
+IMMEDIATE ACTIONS:
+Immediately isolate FILE-SERVER-01 from the network
+Identify all network shares accessible from this machine
+Check if backup systems are reachable from infected machine
+...
+ESCALATE TO TIER 2: Yes
+REASON: Active ransomware encryption requires senior analyst
+IOCs TO DOCUMENT:
+Process: svchost32.exe
+Path: C:\Users\Admin\AppData\Local\Temp\svchost32.exe
+SENTINEL KQL QUERY:
+SecurityEvent
+| where EventID == 4688
+| where NewProcessName contains "svchost32"
