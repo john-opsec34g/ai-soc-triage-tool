@@ -105,6 +105,8 @@ SecurityEvent
 | where EventID == 4688
 | where NewProcessName contains "svchost32"
 
+---
+
 ## Tools and Technologies
 
 | Tool | Purpose |
@@ -120,6 +122,123 @@ SecurityEvent
 
 ## Installation
 
+**Step 1 — Clone the repository**
+```bash
+git clone https://github.com/john-opsec34g/ai-soc-triage-tool
+cd ai-soc-triage-tool
+```
+
+**Step 2 — Install required library**
+```bash
+pip install google-generativeai
+```
+
+**Step 3 — Get your free Gemini API key**
+- Go to aistudio.google.com
+- Sign in with Gmail
+- Click Get API Key
+- Copy your key
+
+**Step 4 — Add your API key**
+Open soc_triage_v3.py and replace:
+```python
+API_KEY = "PASTE_YOUR_API_KEY_HERE"
+```
+with your actual key.
+
+**Step 5 — Run the tool**
+```bash
+python soc_triage_v3.py
+```
+
+---
+
+## How to Use
+
+**Option 1 — Custom Alert**
+Select option 1 and paste any real or simulated security alert.
+The AI analyses it and returns full triage guidance.
+
+**Option 2 — Real-World Scenarios**
+Select option 2 to choose from 15 scenarios based on real
+incidents. Each scenario is analysed by AI automatically.
+
+**Option 3 — Random Attack Mode**
+Select option 3 for a surprise scenario — good for daily
+practice without knowing the attack type in advance.
+
+**Option 4 — Session Summary**
+View all alerts triaged in the current session with verdicts.
+
+---
+
+## MITRE ATT&CK Coverage
+
+This tool provides detection and analysis guidance for
+techniques across these MITRE ATT&CK tactics:
+
+- Initial Access
+- Execution
+- Persistence
+- Privilege Escalation
+- Defense Evasion
+- Credential Access
+- Discovery
+- Lateral Movement
+- Collection
+- Command and Control
+- Exfiltration
+- Impact
+
+---
+
+## Connection to My SOC Portfolio
+
+This tool was built alongside my hands-on SOC investigation
+portfolio. The same attack techniques covered in my
+CyberDefenders investigations are represented as scenarios
+in this tool:
+
+- LLMNR/NBT-NS Poisoning — from MNR & NBT-NS Investigation
+- Pass-the-Hash — from Active Directory Lab
+- Phishing Kit Analysis — from GrabThePhisher Investigation
+- Malware C2 Communication — from DanaBot Investigation
+- Process Injection — from Amadey Trojan Memory Forensics
+
+View my full investigation portfolio:
+github.com/john-opsec34g/soc-analyst-labs
+
+---
+
+## What I Learned Building This
+
+- How to integrate Python with AI APIs
+- How AI can assist but not replace human SOC analysts
+- The importance of structured triage documentation
+- How the same attack appears differently across log sources
+- How to generate detection queries from attack descriptions
+
+---
+
+## Author
+
+**John Victory**
+Junior SOC Analyst in Training | Nigeria
+
+Certifications: SC-200 | AZ-500 | AZ-900 | SC-100 |
+Cisco CyberOps | Security+ | Network+ | ISC2 CC
+
+Portfolio: github.com/john-opsec34g
+LinkedIn: linkedin.com/in/john-victory
+
+---
+
+## Disclaimer
+
+This tool is built for educational and defensive security
+purposes only. All attack scenarios are based on publicly
+documented incidents for learning purposes. No real systems
+were harmed in the creation of this tool.
 **Step 1 — Clone the repository**
 ```bash
 git clone https://github.com/john-opsec34g/ai-soc-triage-tool
