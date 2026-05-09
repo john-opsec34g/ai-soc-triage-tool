@@ -104,3 +104,23 @@ SENTINEL KQL QUERY:
 SecurityEvent
 | where EventID == 4688
 | where NewProcessName contains "svchost32"
+
+## Tools and Technologies
+
+| Tool | Purpose |
+|---|---|
+| Python 3 | Core programming language |
+| Google Gemini API | AI analysis engine (free tier) |
+| google-generativeai | Python library for Gemini |
+| MITRE ATT&CK | Attack classification framework |
+| Microsoft Sentinel KQL | Detection query generation |
+| Splunk SPL | Detection query generation |
+
+---
+
+## Installation
+
+**Step 1 — Clone the repository**
+```bash
+git clone https://github.com/john-opsec34g/ai-soc-triage-tool
+cd ai-soc-triage-tool
