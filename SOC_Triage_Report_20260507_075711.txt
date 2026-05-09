@@ -1,0 +1,48 @@
+
+╔══════════════════════════════════════════════════════════╗
+║           SOC ALERT TRIAGE REPORT                        ║
+║           AI-Assisted Analysis                           ║
+╚══════════════════════════════════════════════════════════╝
+
+Analyst:    John Victory
+Date/Time:  2026-05-07 at 07:57:11
+Tool:       AI SOC Triage v1.0
+Portfolio:  github.com/john-opsec34g
+
+══════════════════════════════════════════════════════════
+ORIGINAL ALERT SUBMITTED FOR TRIAGE:
+══════════════════════════════════════════════════════════
+
+CRITICAL ALERT: Ransomware Behaviour Detected
+Source: Endpoint Detection and Response (EDR)
+
+Details:
+- Infected system: FILE-SERVER-01
+- Files modified: 847 files in under 4 minutes
+- File extension pattern: All .docx .xlsx .pdf changed to .locked
+- Process responsible: svchost32.exe (note: fake — not legitimate svchost)
+- Malicious process location: C:\Users\Admin\AppData\Local\Temp\svchost32.exe
+- Time detected: 1:23 AM
+- No active user session at time of incident
+- FILE-SERVER-01 has 12 network shares mapped by other machines
+- Backup system (BACKUP-01) is accessible from FILE-SERVER-01
+- Antivirus on this machine was disabled 2 hours before this alert
+
+
+══════════════════════════════════════════════════════════
+AI TRIAGE ANALYSIS AND RECOMMENDATIONS:
+══════════════════════════════════════════════════════════
+
+ERROR: Could not connect to AI
+Reason: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+
+TROUBLESHOOTING:
+1. Check your internet connection
+2. Verify your API key is correct in the API_KEY line at the top
+3. Make sure you copied the full API key from aistudio.google.com
+4. Try running the tool again
+
+
+══════════════════════════════════════════════════════════
+END OF REPORT
+══════════════════════════════════════════════════════════
